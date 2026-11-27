@@ -1,0 +1,15 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Dataset and uploaded images
+archive/
+uploads/
+
+# Environment and local files
+.env
+*.log

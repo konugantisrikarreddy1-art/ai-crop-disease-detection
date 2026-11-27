@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+</head>
+<body>
+  <button class="back-button" onclick="window.history.back()">
+  &#8592; Back
+</button>
+  <style>
+    body {
+      background: #f8f9fa;
+      font-family: Arial, sans-serif;
+      background:url(static/image/pic11.jpg) no-repeat center center fixed;
+      background-size: cover;
+      margin: 0;
+      height: 100vh;
+      display: grid;
+      place-items: center;
+    }  
+    .back-button { 
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  z-index: 1000;
+  padding: 10px 20px;
+  background: rgba(34, 49, 34, 0.8); /* Earthy green overlay */
+  color: #fff; /* White text for contrast */
+  border: 2px solid #4d704d; /* Slightly lighter earth green */
+  border-radius: 8px;
+  font-size: 18px;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  cursor: pointer;
+  box-shadow: 0 3px 15px rgba(30, 20, 10, 0.3);
+   transition: background 0.3s; 
+}
+
+.back-button:hover {
+  background: rgba(34, 100, 34, 0.9); /* Brighter green on hover */
+}
+    
+    th{
+      color: white;
+    }
+    td a{
+      text-decoration: none;
+    }
+    tbody{
+      text-align: center;
+    }
+  </style>
+    <table border="1" style="width:60%; margin: 0 auto; background: white; color: black; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.24); border-collapse: separate;">
+  <thead>
+    <tr style="background:black">
+      <th style="padding:12px;">Language</th>
+      <th style="padding:12px;">Mobile Number</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="padding:10px;">Telugu</td>
+      <td style="padding:10px;"><a href="tel:+919876543210">9876543210</a></td>
+    </tr>
+    <tr>
+      <td style="padding:10px;">Hindi</td>
+      <td style="padding:10px;"><a href="tel:+91912345678">912345678</a></td>
+    </tr>
+    <tr>
+      <td style="padding:10px;">English</td>
+      <td style="padding:10px;"><a href="tel:+919123456999">9123456999</a></td></td>
+    </tr>
+  </tbody>
+</table>
+</body>
+</html>
